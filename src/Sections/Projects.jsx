@@ -14,19 +14,19 @@ export default function Projects() {
     {
       image: "projects/project1.png",
       tags: ["React", "Tailwind", "NodeJS", "MongoDB"],
-      link: "https://www.loom.com/share/36b5b771f1194fe4928375525f6b4de1",
+      link: "https://donyamardani.github.io/admin-dashbord-base/",
       github: "https://github.com/donyamardani/admin-dashbord-base",
     },
     {
       image: "projects/project2.png",
       tags: ["React", "Redux", "MongoDB", "Tailwind"],
-      link: "https://www.loom.com/share/bfafcdb37256411883a39727c5d3d23c",
+      link: "https://donyamardani.github.io/phone-shop/",
       github: "https://github.com/donyamardani/phone-shop",
     },
     {
       image: "projects/project3.png",
       tags: ["React", "Redux", "MUI", "MongoDB"],
-      link: "https://www.loom.com/share/191771fbea3343e9aecac57b31b56945",
+      link: "https://donyamardani.github.io/shopping-site-reaact-project/",
       github: "https://github.com/donyamardani/shopping-site-reaact-project",
     },
     {
